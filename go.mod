@@ -7,7 +7,7 @@ require (
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/klauspost/compress v1.21.0
 	github.com/ulikunitz/xz v0.5.18
-	github.com/urfave/cli/v3 v3.16.2
+	github.com/urfave/cli/v3 v3.16.3
 	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/oauth2 v0.38.0
 )
